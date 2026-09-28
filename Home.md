@@ -1,1 +1,2 @@
-Welcome to the incore-ui wiki!
+[incore‐ui: Release Notes for Maintainers](https://github.com/IN-CORE/IN-CORE/wiki/IN%E2%80%90CORE-Release-Process)
+[IN‐CORE Developer Setup](https://github.com/IN-CORE/incore-ui/wiki/IN%E2%80%90CORE-Developer-Setup)
